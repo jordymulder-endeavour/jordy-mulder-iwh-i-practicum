@@ -1,0 +1,17 @@
+doctype html
+html 
+    head 
+        title= `${title}`
+        meta(name="viewport" content="width=device-width, initial-scale=1")
+        link(rel="stylesheet", href="/css/style.css")
+    body    
+        h1 Add a new plant
+        form(action="/update-cobj", method="POST")
+            label(for="name") Name
+            input(type="text", id="name", name="name")
+            label(for="species") Species
+            input(type="text", id="species", name="species")
+            label(for="care_notes") Care notes
+            input(type="text", id="care_notes", name="care_notes")
+            input(type="submit", value="Add Plant")
+        a(href="/") Return to the homepage
